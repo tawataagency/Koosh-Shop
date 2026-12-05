@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5F1EE"/>
+  <ellipse cx="200" cy="242" rx="112" ry="13" fill="#E3D9D3"/>
+  <!-- Zipper pull -->
+  <path d="M286 92H304C309 92 313 96 313 101C313 106 309 110 304 110H292" stroke="#C59B5F" stroke-width="4" stroke-linecap="round"/>
+  <!-- Top zipper track -->
+  <rect x="116" y="88" width="168" height="14" rx="7" fill="#C9A88E"/>
+  <!-- Quilted cosmetic pouch body -->
+  <path d="M104 102C104 94 110 88 118 88H282C290 88 296 94 296 102L308 214C309 225 300 234 289 234H111C100 234 91 225 92 214L104 102Z" fill="#D4B2AA" stroke="#B68E85" stroke-width="2"/>
+  <!-- Vertical quilted stitching lines -->
+  <path d="M134 94L128 230" stroke="#C09A91" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M167 92L164 232" stroke="#C09A91" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M200 92V232" stroke="#C09A91" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M233 92L236 232" stroke="#C09A91" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M266 94L272 230" stroke="#C09A91" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Leather label patch -->
+  <rect x="172" y="148" width="56" height="24" rx="6" fill="#FAF6F2" stroke="#B68E85" stroke-width="1.5"/>
+  <line x1="184" y1="160" x2="216" y2="160" stroke="#631F28" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Side carry loop -->
+  <path d="M96 146C80 146 74 162 82 174C88 182 96 178 96 178" stroke="#B68E85" stroke-width="6" stroke-linecap="round"/>
+</svg>

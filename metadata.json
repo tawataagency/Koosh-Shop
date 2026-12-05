@@ -1,0 +1,8 @@
+{
+  "name": "کوش شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی کوش شاپ — فروش آنلاین محصولات و کالاهای متنوع، متناسب با دسته‌بندی محصولات فروشگاه، با تمرکز بر خرید اینترنتی آسان و تجربه خرید مطلوب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

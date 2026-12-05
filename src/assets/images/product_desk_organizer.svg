@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F5F3EF"/>
+  <ellipse cx="200" cy="244" rx="126" ry="13" fill="#E2DDD4"/>
+  <!-- Oak wood base tray -->
+  <rect x="86" y="180" width="228" height="54" rx="12" fill="#C8A27A" stroke="#A8825B" stroke-width="2"/>
+  <rect x="96" y="188" width="208" height="38" rx="8" fill="#D5B28D"/>
+  <!-- Matte dark metal pen cup -->
+  <rect x="108" y="96" width="64" height="92" rx="10" fill="#2D2A2B"/>
+  <rect x="108" y="96" width="64" height="12" rx="6" fill="#443F41"/>
+  <!-- Pens & ruler inside -->
+  <rect x="122" y="64" width="8" height="36" rx="3" fill="#C59B5F"/>
+  <rect x="138" y="56" width="9" height="44" rx="3" fill="#631F28"/>
+  <rect x="152" y="70" width="7" height="30" rx="2" fill="#E2DDD4"/>
+  <!-- Minimalist phone/tablet slot stand -->
+  <rect x="184" y="132" width="54" height="56" rx="8" fill="#3B3638"/>
+  <rect x="192" y="140" width="38" height="40" rx="4" fill="#232021"/>
+  <!-- Stacked sticky note & card compartment -->
+  <rect x="248" y="148" width="48" height="40" rx="6" fill="#FAF6F2" stroke="#D5C8BC" stroke-width="1.5"/>
+  <rect x="254" y="140" width="36" height="12" rx="3" fill="#EBDAD5"/>
+</svg>

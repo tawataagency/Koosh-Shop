@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F4F2F1"/>
+  <ellipse cx="200" cy="242" rx="108" ry="12" fill="#E0DAD8"/>
+  <!-- Boarding pass peeking out top -->
+  <rect x="144" y="54" width="112" height="76" rx="8" fill="#FFFFFF" stroke="#D5CBC7" stroke-width="1.5" transform="rotate(6 144 54)"/>
+  <line x1="160" y1="74" x2="226" y2="81" stroke="#631F28" stroke-width="3" stroke-linecap="round"/>
+  <line x1="158" y1="88" x2="210" y2="93" stroke="#CBBFBA" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Textured travel passport wallet body -->
+  <rect x="128" y="88" width="144" height="148" rx="16" fill="#5B1B24" stroke="#3F1017" stroke-width="2"/>
+  <rect x="136" y="96" width="128" height="132" rx="11" stroke="#7A2D38" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Minimalist emblem & magnetic clasp -->
+  <circle cx="200" cy="146" r="20" stroke="#D9B89C" stroke-width="2"/>
+  <ellipse cx="200" cy="146" rx="9" ry="20" stroke="#D9B89C" stroke-width="1.5"/>
+  <line x1="180" y1="146" x2="220" y2="146" stroke="#D9B89C" stroke-width="1.5"/>
+  <line x1="168" y1="184" x2="232" y2="184" stroke="#D9B89C" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Magnetic strap tab -->
+  <rect x="256" y="148" width="24" height="28" rx="8" fill="#46131A" stroke="#7A2D38" stroke-width="1.5"/>
+  <circle cx="268" cy="162" r="3" fill="#D9B89C"/>
+</svg>

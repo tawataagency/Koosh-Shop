@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F4F5F3"/>
+  <ellipse cx="200" cy="242" rx="116" ry="13" fill="#DFE3DF"/>
+  <!-- Borosilicate Glass Carafe -->
+  <path d="M138 72C138 66 143 62 149 62H193C199 62 204 66 204 72L200 106L218 148C222 158 223 170 222 184L218 220C217 229 209 236 200 236H142C133 236 125 229 124 220L120 184C119 170 120 158 124 148L142 106L138 72Z" fill="#E6F0EE" fill-opacity="0.72" stroke="#8FA8A4" stroke-width="2.5"/>
+  <!-- Carafe water tint -->
+  <path d="M126 172C144 166 164 176 184 170C198 166 210 170 218 174L216 218C215 225 208 231 200 231H142C134 231 127 225 126 218L126 172Z" fill="#B9D3CF" fill-opacity="0.48"/>
+  <!-- Cork / Bamboo stopper -->
+  <rect x="148" y="50" width="46" height="18" rx="5" fill="#C9A276" stroke="#A67E53" stroke-width="1.5"/>
+  <!-- Glass highlight -->
+  <path d="M136 154L129 212" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <!-- Matching double-wall glass tumbler -->
+  <path d="M242 148C242 144 245 141 249 141H297C301 141 304 144 304 148L298 224C297 231 291 236 284 236H262C255 236 249 231 248 224L242 148Z" fill="#E6F0EE" fill-opacity="0.75" stroke="#8FA8A4" stroke-width="2.5"/>
+  <path d="M249 162H297L292 214C291 220 286 224 280 224H266C260 224 255 220 254 214L249 162Z" fill="#C8DCD8" fill-opacity="0.5"/>
+  <path d="M254 156L257 210" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</svg>
